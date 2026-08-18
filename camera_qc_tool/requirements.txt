@@ -1,0 +1,7 @@
+# 摄像头智能聚焦识别质检软件 依赖
+opencv-python>=4.8
+numpy>=1.24
+pytesseract>=0.3.10
+pandas>=1.5
+# tkinter 显示 OpenCV 画面需要 Pillow
+Pillow>=9.0

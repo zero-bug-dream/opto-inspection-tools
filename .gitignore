@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Per-tool generated outputs
+camera_qc_tool/logs/
+camera_qc_tool/screenshots/
+camera_qc_tool/reports/
+spot_quality_tool/outputs/
+spot_quality_tool/detection_report.csv
+image_preprocess_tool/output/
+dof_calculator/dof_records.csv
+*.log
